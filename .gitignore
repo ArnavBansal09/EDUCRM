@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+.vercel/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env.test.local
+/public/sw.js
+coverage/
+.env.development.local
+AGENTS.md
